@@ -188,10 +188,10 @@ Open a Pull Request
 This project is open-source and available under the MIT License.
 
 👨‍💻 Developer
-Created with ❤️ by [Your Name]
+Created with ❤️ by Imam Hossain
 
 📧 Contact
-For questions or support, please contact: [your-email@example.com]
+For questions or support, please contact: md.imamhossain.bng@gmail.com
 
 Troubleshooting
 Storage Link Issues
